@@ -1,0 +1,6 @@
+{
+  "name": "قلمروهای بی‌نهایت",
+  "description": "بازی اکشن-پلتفرمر سایبرپانک ۵۰ مرحله‌ای با ۱۰ مپ، ۳۰ دشمن، ۲۰ قهرمان، ۸ سلاح و ویژگی‌های تصادفی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
